@@ -33,5 +33,7 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 
 # 其他地名
 ##芷江
-湘湘去重庆是在芷江机场上飞机，
+湘湘去重庆是在芷江机场上飞机，，陈纳德及其所组织的美国志愿航空队“飞虎队”
+1945年4月，中日双方一场围绕着芷江机场的争夺战——湘西会战（又名芷江会战）打响。
 芷江受降
+[论芷江机场的历史地位](http://www.flyingtiger-cacw.com/gb_296.htm）
