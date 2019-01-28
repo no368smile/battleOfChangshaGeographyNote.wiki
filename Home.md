@@ -21,7 +21,17 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 [湘中盆地](https://baike.baidu.com/item/湘中盆地)
 
 # 长沙及其周边
+## 新河
 ## 岳麓山
 ## 福林铺
 ## 笔架山
 ## 金盆岭 
+
+# 从长江到长沙之间的其他主要水系
+## 新墙河
+## 汨罗江
+
+# 其他地名
+##芷江
+湘湘去重庆是在芷江机场上飞机，
+芷江受降
