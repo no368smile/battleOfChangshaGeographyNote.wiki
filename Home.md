@@ -37,3 +37,4 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 1945年4月9日－1945年6月7日，湘西会战（又名芷江会战，雪峰山会战），是一场围绕着芷江机场的争夺战，也是抗战期间最后一次大会战。
 芷江受降
 [论芷江机场的历史地位](http://www.flyingtiger-cacw.com/gb_296.htm）
+[湘西会战](https://baike.baidu.com/item/湘西会战/1167142?fromtitle=雪峰山会战&fromid=4400484)
