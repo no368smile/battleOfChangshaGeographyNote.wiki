@@ -15,12 +15,12 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 + 1944年6月-1944年8月， “衡阳保卫战”
 
 # 湖南地形特征
-
+两河
 []()
 [长沙盆地](https://baike.baidu.com/item/长沙盆地)
 [湘中盆地](https://baike.baidu.com/item/湘中盆地)
 
-# 长沙及其周边
+# 剧中战场的地名
 ## 新河
 ## 岳麓山
 ## 福林铺
@@ -29,9 +29,16 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 湖南省岳阳市岳阳县杨林镇
 ## 金盆岭 
 
+
 # 从长江到长沙之间的其他主要水系
 ## 新墙河
 ## 汨罗江
+## 捞刀河
+
+# 铁路
+## 长沙到昆明的铁路
+沪昆客运高铁的沿线选址依然大体遵循了老路线，
+全线东起上海市，途径浙江省杭州市、江西省南昌市、湖南省长沙市、贵州省贵阳市等省会城市，西到云南省昆明市，
 
 # 其他地名
 ##芷江
@@ -40,3 +47,4 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 芷江受降
 [论芷江机场的历史地位](http://www.flyingtiger-cacw.com/gb_296.htm）
 [湘西会战](https://baike.baidu.com/item/湘西会战/1167142?fromtitle=雪峰山会战&fromid=4400484)
+## 沅陵
