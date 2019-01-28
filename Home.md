@@ -24,7 +24,9 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 ## 新河
 ## 岳麓山
 ## 福林铺
+## 学士桥
 ## 笔架山
+湖南省岳阳市岳阳县杨林镇
 ## 金盆岭 
 
 # 从长江到长沙之间的其他主要水系
