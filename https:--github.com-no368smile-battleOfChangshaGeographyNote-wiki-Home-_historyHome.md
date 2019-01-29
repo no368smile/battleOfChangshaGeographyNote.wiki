@@ -2,7 +2,7 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 
 # 战长沙中出现的地理知识
 
-# 湖南省地缘解读
+# 湖南省解读
 
 湖南名称来自洞庭湖，指的是洞庭湖以南和西南的区域。
 除了了北部洞庭湖平原地区联通江汉平原外，与周围各省相接的地区皆为山地地形。
