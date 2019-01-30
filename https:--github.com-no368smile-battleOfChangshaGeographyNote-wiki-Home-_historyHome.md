@@ -21,7 +21,7 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 湖南的城市：
 - 岳阳：湖南最北端的城市，洞庭湖在这里汇入长江，隔江相望就是湖北
 - 常德，怀化：阮江沿岸最重要的两个城市
-- 长沙，株洲，湘潭，郴州：湘江沿岸最重要的城市
+- 长沙，株洲，湘潭，衡阳：湘江沿岸最重要的城市
 
 
 # 湖南发生的主要会战
@@ -74,3 +74,5 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 [论芷江机场的历史地位](http://www.flyingtiger-cacw.com/gb_296.htm）
 [湘西会战](https://baike.baidu.com/item/湘西会战/1167142?fromtitle=雪峰山会战&fromid=4400484)
 ## 沅陵
+
+##郴州
