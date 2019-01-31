@@ -54,7 +54,8 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 ## 笔架山
 湖南省岳阳市岳阳县杨林镇
 ## 金盆岭 
-
+## 灵官渡
+## 天心阁
 
 # 从长江到长沙之间的其他主要水系
 ## 新墙河
