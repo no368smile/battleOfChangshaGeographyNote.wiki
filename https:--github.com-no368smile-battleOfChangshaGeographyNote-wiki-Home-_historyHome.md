@@ -63,6 +63,7 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 姐夫是这片阵地的负责人
 
 # 剧中长沙相关地名
+## 八角亭
 ## 新河
 文夕大火前，日军在攻打岳阳，到了新墙河，几经谣传成了日军已经到了新河。
 ## 湖南省长沙市天心区茶园巷
