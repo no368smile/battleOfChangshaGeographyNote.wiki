@@ -105,3 +105,6 @@ Welcome to the battleOfChangshaGeographyNote wiki!
 ## 郴州
 郴州在衡阳以南约200km，湖南省最南端的城市，向男士是广东韶关了。
 衡阳失守后，李玉堂收容预十师溃兵的地方，小满湘湘在此相遇，随后湘湘在这里找到了清明。
+
+## 汉寿
+姐夫的老家
